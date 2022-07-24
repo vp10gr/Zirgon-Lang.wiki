@@ -1,5 +1,5 @@
 Welcome to the podzol wiki!
-```swift
+```yml
 - implement "<<namespace>>";                                                  : Imports functions and variables from other class
 - namespace "<namespace>"                                                     : Creates a pubnblic use name for the script/library
 - global/non func <name of function>() { <code>; }                            : Creates a method that when called executes the code
