@@ -1,5 +1,5 @@
 Welcome to the podzol wiki!
-
+```swift
 - implement "<<namespace>>";                                                  : Imports functions and variables from other class
 - namespace "<namespace>"                                                     : Creates a pubnblic use name for the script/library
 - global/non func <name of function>() { <code>; }                            : Creates a method that when called executes the code
@@ -35,6 +35,7 @@ Welcome to the podzol wiki!
 - msgbx("<Text>", "<Title>", <Error/Info/Warn>);                              : Creates a gui messagebox;
 - question("<Text>", "<Title>");                                              : Creates a gui question dialog
 - on(debug) { <code>; }                                                       : Runs the part of the code only when compilemode is set to debug
+```
 - on(release) { <code>; }                                                     : Runs the part of the code only when compilemode is set to release
 - on(<windows/mac/linux/custom (can be supported for compiler)>) { <code>; }  : Runs the part of the code only if the code runs on specified platform
 - //Part <name of part> //EndPart                                             : Some code editors can support the 'part comment block', this block can specify specific parts of your code so you can write cleaner
