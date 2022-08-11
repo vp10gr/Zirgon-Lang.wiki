@@ -1,4 +1,4 @@
-Welcome to the podzol wiki!
+Welcome to the Zircon wiki!
 ```yml
 - implement "<<namespace>>";                                                     : Imports functions and variables from other class
 - namespace "<namespace>"                                                        : Creates a public use name for the script/library
